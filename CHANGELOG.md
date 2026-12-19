@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.3.0] - 2026-12-19
+- Integrated **awesome-design-md** & **LLM UI Smells** best practices:
+  - Added the **~50-Line Lean `DESIGN.md` Rule** (3 core color tokens + free Google Fonts CJK pairing + explicit `Do's and Don'ts`) to prevent semantic pollution and paid-font fallback traps.
+  - Expanded Anti-AI-Slop checklist to cover all 8 LLM UI Smells (no monospace eyebrows, no fake telemetry green dots, no prompt bleed in copy, no nested cards, no emoji over-decoration).
+
 ## [1.2.0] - 2026-12-13
 - Integrated **Oil UI** principles: Anti-New-Era-AI-Slop (no meaningless English capsule tags, no nested cards), Visual Subtraction, 3-Direction Divergence, and Context-Free Visual Review.
 - Added **Million-Dollar Flagship Craft** engineering standards in Phase 3: ComfyUI/real photography scrim blending, SVG film grain, multi-layered inset highlights, magnetic cursor, interactive hotspots, and Web Audio/Canvas sensory feedback.

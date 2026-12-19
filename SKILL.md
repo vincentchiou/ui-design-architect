@@ -19,7 +19,10 @@ description: >-
 1. **先立規範，再寫程式（`DESIGN.md` First）**：動手寫任何前端元件前，必須先確立設計系統 Token（色彩、字體、間距、圓角、陰影、動效），避免風格漂移。
 2. **拒絕 AI 味（Anti-AI-Slop）**：
    - 嚴禁無腦套用廉價紫藍漸層、過度霓虹發光、Emoji 充當圖示或 `Lorem ipsum` 假字。
-   - **破除「新時代 AI 味」**：嚴禁在每個模組標題上方硬塞無意義英文小膠囊標籤（如 `WORKSPACE` / `CORE FEATURES`）、嚴禁標題下強加冗長解釋副標題、嚴禁「圓角卡片套圓角卡片（Nested Card-in-Card）」。
+   - **破除「新時代 AI 味（LLM UI Smells）」**：
+     - 嚴禁在每個模組標題上方硬塞無意義英文小膠囊或等寬小眉標（如 `WORKSPACE`、`01 // SYSTEM OVERVIEW`）。
+     - 嚴禁在靜態卡片旁放假即時遙測（如發光綠點或 `LIVE` 徽章），或將技術實作細節外洩到給一般用戶看的文案中（Prompt Bleed）。
+     - 嚴禁標題下強加冗長解釋副標題、嚴禁「圓角卡片套圓角卡片（Nested Card-in-Card）」。
 3. **實用性與狀態完備（Practicality & All States）**：每個介面都必須考慮 **Loading（骨架屏）、Empty（空狀態引導）、Error（錯誤提示）、Hover/Focus/Disabled** 與真實操作流，不能只有「靜態好看」。
 4. **視覺減法與呼吸感（Visual Subtraction & Whitespace）**：寧少勿多，主動拿掉多餘邊框、分隔線與裝飾卡片；透過字重、字級對比與克制留白建立焦點，確保使用者 3 秒內看懂主操作（Primary CTA）。
 5. **實機／無上下文視覺審查（Context-Free Visual Verification）**：產出後必須檢查 Desktop / Tablet / Mobile 三種斷點與對比度（WCAG AA ≥ 4.5:1），並以「首次見面的第三方視角」審視截圖，剔除任何模板感與冗餘文案。
@@ -78,7 +81,9 @@ description: >-
 
 ### Phase 2：建立設計藍圖（`DESIGN.md` & `SITE.md`）
 在開始寫元件前，先產出或更新設計規範（細節見 [設計系統檢核表](./references/design-system-checklist.md)）：
-- **`DESIGN.md`**：定義 Primary / Surface / Text / Border / Semantic 色彩 Token、字體組合（建議 Google Fonts 如 `Inter` / `Plus Jakarta Sans` + `Noto Sans TC`）、間距尺規（4px/8px 倍數）、圓角與陰影階層。
+- **「50 行極簡客製 `DESIGN.md` 法則」**：參考 `awesome-design-md` 等大廠規範時，**切忌直接整份貼入 600–700 行原始檔**（容易造成業務語意污染與付費字體找不到而退回醜預設字體）。請濃縮為 **~50 行雙層結構**：
+  1. **上半部（規格表）**：只鎖定 3 個核心色票（底色／主文字／1 個強調色）、**免費 Google Fonts 繁中＋英字體**（如 `Noto Serif TC` / `Noto Sans TC` + `Inter`）、間距尺規（4px/8px 倍數）與圓角階層。
+  2. **下半部（設計說明 ＋ `Do's and Don'ts`）**：簡述畫面氣氛與明確的去 AI 味禁忌清單（禁止漸層、禁止等寬小眉標、禁止假綠點、禁止巢狀卡片）。
 - **`SITE.md`**（多頁應用必備）：條列頁面路由、導覽架構、共用 Layout 與每頁核心 CTA。
 
 ### Phase 3：元件化與極致旗艦工藝實作（Crafted Implementation）
