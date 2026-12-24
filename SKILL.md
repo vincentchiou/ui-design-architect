@@ -102,7 +102,11 @@ description: >-
 - 若使用者需要產品展示影片，可搭配 **Remotion** 將實作好的 UI 畫面轉為 60FPS 動態展示短片。
 
 ### Phase 5：品質稽核與驗收（Self-Audit & Delivery）
-交付前逐項核對以下 6 項（若有任一項未過，立即修正後再交付）：
+交付前先執行確定性檢核腳本檢查精簡 `DESIGN.md` 與反 AI 味禁忌：
+```bash
+python "<skill_dir>/scripts/verify_ui.py" --design-md "DESIGN.md" --target "<專案或HTML路徑>"
+```
+再逐項核對以下 6 項（若有任一項未過，立即修正後再交付）：
 1. [ ] 色彩與字體是否嚴格遵守 `DESIGN.md`，無任意寫死的雜亂色碼？
 2. [ ] 主操作（Primary CTA）是否在視覺上最突出，層級清晰？
 3. [ ] 是否包含 Loading / Empty / Error / Hover / Focus 等完整互動狀態？

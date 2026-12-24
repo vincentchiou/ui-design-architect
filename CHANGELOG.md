@@ -1,5 +1,8 @@
 # Changelog
 
+## [1.3.1] - 2026-12-24
+- 新增確定性 UI 考卷 `scripts/verify_ui.py`：自動檢查精簡 `DESIGN.md` 行數上限，並掃描 HTML/TSX/JSX 是否殘留 `Lorem ipsum`、無意義英文眉標等 LLM UI Smells。
+
 ## [1.3.0] - 2026-12-19
 - Integrated **awesome-design-md** & **LLM UI Smells** best practices:
   - Added the **~50-Line Lean `DESIGN.md` Rule** (3 core color tokens + free Google Fonts CJK pairing + explicit `Do's and Don'ts`) to prevent semantic pollution and paid-font fallback traps.
